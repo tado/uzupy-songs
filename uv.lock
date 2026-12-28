@@ -102,8 +102,8 @@ wheels = [
 
 [[package]]
 name = "uzupy"
-version = "0.6.0"
-source = { git = "https://github.com/tado/uzupy#b5c10bbce3cd81daa09e4a7fec5d0924dcfae83d" }
+version = "0.8.0"
+source = { git = "https://github.com/tado/uzupy#5e56cbf02a1837760a16142af2904eb3e3ea5b81" }
 dependencies = [
     { name = "linkpython-extern" },
 ]
